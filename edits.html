@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Video Editing Services — Hire Me</title>
+    <link rel="stylesheet" href="edit.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <!-- Favicon (user image) -->
+    <link rel="icon" href="ChatGPT%20Image%2020.%20jan.%202026%2C%2016.42.52.png" type="image/png" />
+    <meta name="description" content="Hire a video editor — simple packages and fast turnaround." />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <h1>I'll edit your videos — fast, affordable, professional</h1>
+        <p>Choose a package and place an order — I'll contact you within 24 hours.</p>
+        <a href="#packages" class="btn">View Packages</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="packages" class="packages">
+        <div class="package" data-package="Basic" data-price="10">
+          <h2>Basic</h2>
+          <p>Up to 2 min edit, cool transactions, Good Graphics captions,Music🐳</p>
+          <div class="price">10 kr</div>
+          <button class="buy-btn">Buy <span class="btn-price">10 kr</span></button>
+        </div>
+        <div class="package" data-package="Standard" data-price="25">
+          <h2>Standard</h2>
+          <p>Up to 10 min, music, transitions, Good graphics captions!🙀</p>
+          <div class="price">25 kr</div>
+          <button class="buy-btn">Buy <span class="btn-price">25 kr</span></button>
+        </div>
+        <div class="package" data-package="Premium" data-price="99">
+          <h2>Premium</h2>
+          <p>Editing video up to 1 hour, whith 4k Quality! cool animations and captions!🐦‍🔥</p>
+          <div class="price">99 kr</div>
+          <button class="buy-btn">Buy <span class="btn-price">99 kr</span></button>
+        </div>
+      </section>
+
+      <section id="order" class="order">
+        <h2>Place an order</h2>
+
+        <!-- Stylish Formspree-backed order form -->
+        <form id="orderForm" action="https://formspree.io/f/mgoolkgp" method="POST" class="order-card">
+          <div class="input-row">
+            <div class="input-group">
+              <label class="floating"
+                >Name on the app you use to Pay whith!
+                <input name="name on the app you use to Pay whith!" required />
+              </label>
+            </div>
+            <div class="input-group">
+              <label class="floating"
+                >Email
+                <input type="email" name="email" required />
+              </label>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="input-group full">
+              <label class="floating"
+                >Video link or description
+                <input name="video" placeholder="YouTube/Drive link or notes" />
+              </label>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="input-group">
+              <label class="floating"
+                >Package
+                <select name="package" id="packageSelect">
+                  <option>Basic</option>
+                  <option>Standard</option>
+                  <option>Premium</option>
+                </select>
+              </label>
+            </div>
+            <div class="input-group">
+              <label class="floating"
+                >Notes
+                <textarea name="notes" rows="2"></textarea>
+              </label>
+            </div>
+          </div>
+
+          <label class="floating"
+            >Message (optional)
+            <textarea name="message" rows="3" placeholder="Anything else you want me to know?"></textarea>
+          </label>
+
+          <input type="hidden" name="_subject" value="New edit order" />
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary submit-animated">Send order</button>
+          </div>
+        </form>
+
+        <div id="message" class="message" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <!-- Modal -->
+    <div id="checkoutModal" class="modal hidden" role="dialog" aria-hidden="true">
+      <div class="modal-content">
+        <button id="modalClose" class="modal-close" aria-label="Close">&times;</button>
+        <h3 id="modalTitle">Checkout</h3>
+        <p id="modalBody"></p>
+        <button id="confirmBtn" class="btn primary">Confirm Purchase</button>
+      </div>
+    </div>
+
+    <!-- Side label: click to open tutorial -->
+    <button id="tutorialToggle" class="tutorial-toggle" aria-label="Open tutorial">Click here for tutorial</button>
+
+    <script src="edit.js"></script>
+    <!-- EmailJS SDK (used to send order notification emails). Sign up for EmailJS and add IDs to edit.js -->
+    <script type="text/javascript" src="https://cdn.emailjs.com/sdk/3.2.0/email.min.js"></script>
+  </body>
+</html>
